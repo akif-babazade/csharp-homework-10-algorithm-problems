@@ -22,8 +22,8 @@ Code Academy (qrup SE201) üçün ev tapşırığı. Bütün məsələlər bir k
 Lazımdır: [.NET 10 SDK](https://dotnet.microsoft.com/download)
 
 ```bash
-git clone https://github.com/akif-babazade/Ev-Tapsirigi-2.git
-cd "Ev-Tapsirigi-2/Ev Tapsirigi 2"
+git clone https://github.com/akif-babazade/csharp-homework-10-algorithm-problems.git
+cd "csharp-homework-10-algorithm-problems/Ev Tapsirigi 2"
 dotnet run
 ```
 
